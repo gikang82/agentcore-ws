@@ -53,8 +53,18 @@ agentcore config disableDependencyManagement true
 ```
 npm run build
 
+export CDK_DEFAULT_ACCOUNT=xxxxxx
+export AWS_REGION=us-west-2
+envsubst < agentcore/aws-targets.json.template > agentcore/aws-targets.json
+cat agentcore/aws-targets.json
+```
+
+```
+# 부트스트랩
+cd agentcore/cdk
 npx cdk bootstrap aws://{AccountID}/us-west-2 --bootstrap-kms-key-id AWS_MANAGED_KEY
 
+# 배포
 ./scripts/deploy.sh
 
 
