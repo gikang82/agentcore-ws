@@ -51,6 +51,7 @@ agentcore config disableDependencyManagement true
 3. 패키지 배포
 
 ```
+npm run build
 
 npx cdk bootstrap aws://{AccountID}/us-west-2 --bootstrap-kms-key-id AWS_MANAGED_KEY
 
