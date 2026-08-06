@@ -65,6 +65,7 @@ cd agentcore/cdk
 npx cdk bootstrap aws://{AccountID}/us-west-2 --bootstrap-kms-key-id AWS_MANAGED_KEY
 
 # 배포
+cd ../../
 ./scripts/deploy.sh
 
 
